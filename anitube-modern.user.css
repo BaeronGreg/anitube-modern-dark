@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AniTube Modern Dark
 @namespace      anitube.in.ua
-@version        4.13.0
+@version        4.14.0
 @description    Сучасний темний редизайн для anitube.in.ua — ширший макет, картки, скляна шапка, шрифт Manrope
 @license        MIT
 @preprocessor   default
@@ -8558,6 +8558,7 @@ a.btn_torrent.magnet::before {
   --at-line-2: var(--line-2);
   --at-r: var(--r);
   --at-r-sm: var(--r-sm);
+  --at-accent: var(--accent);
 }
 :is(.ach, .att, .an, .aach-toasts),
 body.dark :is(.ach, .att, .an, .aach-toasts) {
@@ -8986,4 +8987,280 @@ body.dark :is(.ach, .att, .an, .aach-toasts) {
 .hist-sp .hist-prog-line { background: var(--s3) !important; }
 .hist-sp .hist-prog-line span { background: linear-gradient(90deg, var(--accent), var(--accent2)) !important; }
 .hist-sp .hist-bar .hist-clear { background: none !important; border-color: transparent !important; color: var(--red) !important; }
+/* =====================================================================
+   НОВІ БЛОКИ САЙТУ (4.14.0, грудень 2026) — знайдено скриптом site-check
+   ===================================================================== */
+
+/* --- Пов'язані й схожі аніме (.afc, anifranchise.css) --- */
+.afc { border-radius: var(--r-sm) !important; }
+.afc:hover { background: var(--s2) !important; border-color: var(--line-2) !important; }
+.afc.afc--cur {
+  background: color-mix(in srgb, var(--accent) 10%, var(--s2)) !important;
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent) !important;
+}
+.afc-poster img,
+.afc-ph {
+  width: 87px !important;
+  height: 118px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  background: var(--s3) !important;
+  box-shadow: none !important;
+}
+.afc-ph { border: 1px dashed var(--line-2) !important; box-sizing: border-box !important; color: var(--tx-lo) !important; font-family: var(--font) !important; }
+.afc .afc-n {
+  background: var(--s3) !important;
+  color: var(--tx-hi) !important;
+  font: 700 11px/22px var(--font) !important;
+  box-shadow: 0 0 0 2px var(--s1) !important;
+}
+.afc.afc--ext .afc-n { background: color-mix(in srgb, var(--accent2) 30%, var(--s2)) !important; }
+.afc.afc--seen .afc-n { background: color-mix(in srgb, var(--green) 30%, var(--s2)) !important; }
+.afc.afc--cur .afc-n { background: color-mix(in srgb, var(--accent) 40%, var(--s2)) !important; }
+.afc-body { color: var(--tx-lo) !important; font: 500 12.5px/1.45 var(--font) !important; }
+.afc .afc-title {
+  padding: 0 !important;
+  background: none !important;
+  color: var(--tx-hi) !important;
+  font: 700 14px/1.4 var(--font) !important;
+  text-shadow: none !important;
+}
+.afc:hover .afc-title,
+.afc.afc--cur .afc-title { color: color-mix(in srgb, var(--accent), #fff 25%) !important; }
+.afc.afc--miss .afc-title,
+.afc.afc--miss .afc-body { color: var(--tx-lo) !important; }
+.afc-v,
+.afc-l,
+.afc-st {
+  --c: var(--accent);
+  background: color-mix(in srgb, var(--c) 16%, transparent) !important;
+  border-color: color-mix(in srgb, var(--c) 40%, transparent) !important;
+  border-radius: 6px !important;
+  color: color-mix(in srgb, var(--c), #fff 25%) !important;
+}
+.afc-v { font: 700 11px/20px var(--font) !important; }
+.afc-l, .afc-st { font: 600 11px/17px var(--font) !important; }
+.afc-v.dub, .afc-l.soon, .afc-st.green { --c: var(--green); }
+.afc-v.sub, .afc-l.opt, .afc-st.yellow { --c: var(--yellow); }
+.afc-v.ds, .afc-l.add, .afc-st.violet { --c: var(--accent2); }
+.afc-l.off, .afc-st.red { --c: var(--red); }
+.afc-l.skip { --c: var(--tx-lo); }
+.afc .afc-story { color: var(--tx) !important; font-size: 12px !important; line-height: 1.45 !important; }
+.afc-note::before { color: var(--green) !important; }
+.afc-beta a { color: var(--tx-lo) !important; }
+.afc [data-tip]:hover::after {
+  background: var(--s3) !important;
+  border: 1px solid var(--line-2);
+  border-radius: 8px !important;
+  color: var(--tx-hi) !important;
+  font: 500 12px/1.4 var(--font) !important;
+}
+.afc [data-tip]:hover::before { border-top-color: var(--s3) !important; }
+
+/* Кнопка «Усі схожі» і сторінка схожих аніме */
+.box .anisim-all,
+.asim-bar .asim-f,
+.asim-bar .asim-back {
+  background: var(--s2) !important;
+  border: 1px solid var(--line-2) !important;
+  border-radius: 9px !important;
+  color: var(--tx) !important;
+  font-family: var(--font) !important;
+  font-weight: 600 !important;
+  text-shadow: none !important;
+}
+.box .anisim-all:hover,
+.asim-bar .asim-f:hover,
+.asim-bar .asim-back:hover { background: var(--s3) !important; border-color: var(--accent) !important; color: var(--tx-hi) !important; }
+.asim-bar .asim-f.on {
+  background: color-mix(in srgb, var(--accent) 22%, var(--s2)) !important;
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent) !important;
+  color: var(--tx-hi) !important;
+}
+.asim-hint, .asim-empty { color: var(--tx-lo) !important; }
+
+/* --- Плашки під описом: опенінґи й торренти --- */
+.op-row .op-teaser { border: 1px solid var(--line-2) !important; border-radius: var(--r-sm) !important; }
+.op-row .op-teaser--torrent { background: var(--s2) !important; }
+.op-row .op-teaser--torrent:hover { background: var(--s3) !important; border-color: var(--accent) !important; }
+.op-teaser--torrent .op-teaser__title { color: var(--tx-hi) !important; }
+.op-teaser--torrent .op-teaser__subtitle { color: var(--tx-lo) !important; }
+.op-teaser--torrent .op-teaser__icon,
+.op-teaser--torrent .op-teaser__cta {
+  background: color-mix(in srgb, var(--accent) 20%, var(--s2)) !important;
+  color: color-mix(in srgb, var(--accent), #fff 30%) !important;
+}
+
+/* --- Запрошення увійти під коментарями --- */
+.cg-card { background: var(--s2) !important; border: 1px solid var(--line-2) !important; border-radius: var(--r-sm) !important; box-shadow: none !important; color: var(--tx-lo) !important; font-family: var(--font) !important; }
+.cg-card > * { color: inherit; }
+.cg-card b, .cg-card strong { color: var(--tx-hi) !important; }
+.cg-card .cg-btn {
+  background: color-mix(in srgb, var(--accent) 20%, var(--s2)) !important;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent) !important;
+  border-radius: 9px !important;
+  color: color-mix(in srgb, var(--accent), #fff 30%) !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+.cg-card .cg-btn.cg-alt { background: var(--s3) !important; border-color: var(--line-2) !important; color: var(--tx) !important; }
+.cg-card .cg-btn:hover { border-color: var(--accent) !important; color: var(--tx-hi) !important; }
+
+/* --- Вікове попередження 18+ ---
+   Сайт ховає сторінку під ним величезною білою тінню; тінь лишається, але темна. */
+.message-alert { background: var(--s1) !important; color: var(--tx) !important; box-shadow: 0 -20em 7rem 20em var(--bg) !important; }
+.message-alert-caption { color: var(--tx-hi) !important; }
+.message-alert .message-link { color: var(--accent) !important; }
+.message-alert .message-btn { border-radius: 9px !important; text-shadow: none !important; }
+.message-alert .message-btn-yes { background: color-mix(in srgb, var(--red) 24%, var(--s2)) !important; color: color-mix(in srgb, var(--red), #fff 45%) !important; }
+.message-alert .message-btn-no { background: color-mix(in srgb, var(--green) 24%, var(--s2)) !important; color: color-mix(in srgb, var(--green), #fff 45%) !important; }
+
+/* --- Плеєр: «Продовжити перегляд» --- */
+.progress-resume-hint .resume-hint-yes { background: var(--accent) !important; color: var(--on-accent) !important; }
+
+/* --- AnimeTube: фільтри, мітки, сторінки --- */
+.yt-head, .yt-filters {
+  --yt-accent: var(--accent) !important;
+  --yt-accent-hover: color-mix(in srgb, var(--accent), #fff 15%) !important;
+  --yt-accent-soft: color-mix(in srgb, var(--accent) 25%, transparent) !important;
+  --yt-panel-bg: var(--s2) !important;
+  --yt-field-bg: var(--s1) !important;
+  --yt-border: var(--line-2) !important;
+  --yt-text: var(--tx) !important;
+  --yt-text-muted: var(--tx-lo) !important;
+}
+.yt-filters { border-radius: var(--r-sm) !important; }
+.yt-filters .yt-filters__btn--primary { color: var(--on-accent) !important; text-shadow: none !important; }
+.yt-filters a.yt-filters__btn--reset { color: var(--tx) !important; }
+.yt-filters a.yt-filters__btn--reset:hover { color: var(--accent) !important; }
+.video-category { background: color-mix(in srgb, var(--accent) 14%, transparent) !important; color: color-mix(in srgb, var(--accent), #fff 25%) !important; }
+.youtube-pagination .pagination :is(a, span) {
+  background: var(--s2) !important;
+  border: 1px solid var(--line-2) !important;
+  border-radius: 9px !important;
+  color: var(--tx) !important;
+}
+.youtube-pagination .pagination a:hover { background: var(--s3) !important; border-color: var(--accent) !important; color: var(--tx-hi) !important; }
+.youtube-pagination .pagination .current {
+  background: color-mix(in srgb, var(--accent) 22%, var(--s2)) !important;
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent) !important;
+  color: var(--tx-hi) !important;
+}
+.youtube-pagination .pagination .disabled { background: var(--s1) !important; color: var(--tx-lo) !important; }
+.youtube-pagination .pagination .dots { background: none !important; border-color: transparent !important; }
+
+/* --- Нова форма зворотного зв'язку (.fbk) --- */
+.fbk {
+  --accent: var(--at-accent) !important; /* сайт оголошує тут власний --accent */
+  --surface: var(--s1) !important;
+  --field: var(--s2) !important;
+  --line: var(--line-2) !important;
+  --text: var(--tx) !important;
+  --muted: var(--tx-lo) !important;
+}
+.fbk .fbk-card { background: var(--s1) !important; border: 1px solid var(--line-2) !important; border-radius: var(--r) !important; box-shadow: none !important; }
+.fbk .fbk-head h1 { color: var(--tx-hi) !important; font-family: var(--font) !important; }
+.fbk .fbk-f :is(input, textarea) { background: var(--s2) !important; border: 1px solid var(--line-2) !important; color: var(--tx-hi) !important; }
+.fbk .fbk-f :is(input, textarea):focus { border-color: var(--accent) !important; box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent) !important; }
+.fbk .fbk-send,
+.fbk .fbk-home { background: var(--accent) !important; color: var(--on-accent) !important; box-shadow: none !important; }
+.fbk .fbk-send:hover,
+.fbk .fbk-home:hover { background: color-mix(in srgb, var(--accent), #fff 15%) !important; }
+.fbk .fbk-done__ico { background: color-mix(in srgb, var(--green) 18%, transparent) !important; color: var(--green) !important; }
+
+/* --- Особисті повідомлення (.apm, anipm.css) ---
+   Змінні сайту (--a, --b1, --t1…) отримують значення теми. */
+.apm {
+  --a: var(--accent) !important;
+  --a-on: var(--on-accent) !important;
+  --a-dim: color-mix(in srgb, var(--accent) 14%, transparent) !important;
+  --a-glow: color-mix(in srgb, var(--accent) 25%, transparent) !important;
+  --b1: var(--line) !important;
+  --b2: var(--line-2) !important;
+  --t1: var(--tx-hi) !important;
+  --t2: var(--tx) !important;
+  --t3: var(--tx-lo) !important;
+  --s4: color-mix(in srgb, var(--s3), #fff 8%) !important;
+  --c-green: var(--green) !important;
+  --c-rose: var(--red) !important;
+  --c-amber: var(--yellow) !important;
+  border-color: var(--line-2) !important;
+  border-radius: var(--r) !important;
+  background: var(--s1) !important;
+  box-shadow: none !important;
+  font-family: var(--font) !important;
+}
+.apm * { scrollbar-color: var(--line-2) transparent; }
+.apm .apm-side { background: var(--s1) !important; }
+.apm .apm-search input { background: var(--s2) !important; }
+.apm .apm-main { background: var(--bg) !important; }
+.apm .apm-empty, .apm .apm-more, .apm .apm-start, .apm .apm-hint { color: var(--tx-lo) !important; text-shadow: none !important; }
+.apm :is(.apm-empty, .apm-hint) :is(h2, b, strong) { color: var(--tx-hi) !important; }
+.apm .apm-day span { background: var(--s2) !important; color: var(--tx-lo) !important; box-shadow: none !important; }
+.apm .apm-bubble { background: var(--s2) !important; color: var(--tx-hi) !important; box-shadow: none !important; }
+.apm .apm-msg.is-mine .apm-bubble { background: color-mix(in srgb, var(--accent) 24%, var(--s2)) !important; }
+.apm .apm-meta, .apm .apm-msg.is-mine .apm-meta { color: var(--tx-lo) !important; }
+.apm .apm-state.fa-check-double { color: var(--accent) !important; }
+.apm .apm-msg-menu { background: var(--s3) !important; color: var(--tx) !important; box-shadow: none !important; }
+.apm .apm-drawer-panel { background: var(--s1) !important; }
+
+/* --- AnimeTube після входу: вкладки, порожній список, вікно «Додати відео» --- */
+.yt-head .youtube-tab {
+  background: var(--s2) !important;
+  border: 1px solid var(--line-2);
+  border-radius: 9px !important;
+  color: var(--tx) !important;
+}
+.yt-head .youtube-tab:hover { background: var(--s3) !important; border-color: var(--accent); color: var(--tx-hi) !important; }
+.yt-head .youtube-tab.active {
+  background: color-mix(in srgb, var(--accent) 22%, var(--s2)) !important;
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  color: var(--tx-hi) !important;
+}
+.add-video-btn { background: var(--accent) !important; border-radius: 9px !important; color: var(--on-accent) !important; text-shadow: none !important; }
+.add-video-btn:hover { background: color-mix(in srgb, var(--accent), #fff 15%) !important; }
+.yt-empty, .yt-empty__tips, .yt-empty__label, p.yt-empty__text { color: var(--tx-lo) !important; }
+.yt-empty__icon { background: color-mix(in srgb, var(--accent) 14%, transparent) !important; color: var(--accent) !important; }
+.yt-empty__title, .yt-empty__popular-title { color: var(--tx-hi) !important; }
+.yt-empty__popular-title { border-top-color: var(--line) !important; }
+.yt-empty__link { border-color: color-mix(in srgb, var(--accent) 45%, transparent) !important; color: color-mix(in srgb, var(--accent), #fff 25%) !important; }
+.yt-empty__link:hover { background: color-mix(in srgb, var(--accent) 22%, var(--s2)) !important; color: var(--tx-hi) !important; }
+.add-video-modal .modal-content { background: var(--s1) !important; border: 1px solid var(--line-2); border-radius: var(--r) !important; color: var(--tx) !important; }
+.add-video-modal h3 { color: var(--tx-hi) !important; }
+.add-video-modal .form-group label { color: var(--tx) !important; }
+.add-video-modal .form-control { background-color: var(--s2) !important; border: 1px solid var(--line-2) !important; border-radius: 9px !important; color: var(--tx-hi) !important; }
+.add-video-modal .close-add-video-modal { background: none !important; color: var(--tx-lo) !important; }
+.add-video-modal .close-add-video-modal:hover { color: var(--tx-hi) !important; }
+.add-video-status.success { --c: var(--green); }
+.add-video-status.error { --c: var(--red); }
+.add-video-status.warning { --c: var(--yellow); }
+.add-video-status:is(.success, .error, .warning) {
+  background: color-mix(in srgb, var(--c) 16%, var(--s1)) !important;
+  border-color: color-mix(in srgb, var(--c) 45%, transparent) !important;
+  color: color-mix(in srgb, var(--c), #fff 30%) !important;
+}
+/* Кнопка «Показати ще» в досягненнях: сайт додав !important точнішим селектором */
+.ach .ach-more.color-btn:not(#_) { background: var(--s2) !important; border: 1px solid var(--line-2) !important; color: var(--tx) !important; }
+.ach .ach-more.color-btn:not(#_):hover { border-color: var(--accent) !important; color: var(--tx-hi) !important; }
+
+/* --- Дрібниці --- */
+.navigation .rcol a > span { color: inherit !important; }
+#dle-content > .box > div > h3 { color: var(--tx-hi) !important; }
+body > .container > .title { color: var(--tx-hi) !important; }
+body > .container > .title ~ * { color: var(--tx-lo) !important; }
+@media (max-width: 560px) {
+  form .box > table.tableform,
+  form .box > table.tableform :is(tbody, tr, td) { display: block !important; width: 100% !important; box-sizing: border-box; }
+  form .box > table.tableform td { text-align: left !important; }
+  form .box > table.tableform input[type="text"] { width: 100% !important; box-sizing: border-box; }
+}
+.apm .apm-search input { padding-left: 34px !important; }
+#dle-content > p { max-width: 100%; box-sizing: border-box; }
+@media (max-width: 560px) {
+  .left_torrent_info_block { grid-template-columns: 44px minmax(0, 1fr) 44px minmax(0, 1fr); column-gap: 8px; justify-self: stretch; }
+  .left_torrent_info_block :is(.procent_download_block, .procent_distribution_block) { width: 44px !important; height: 44px !important; }
+  .left_torrent_info_block :is(.col_download, .col_distribution) { margin-right: 0 !important; }
+  .left_torrent_info_block .info_file_torrent { grid-column: 1 / -1; white-space: normal; }
+}
 }
