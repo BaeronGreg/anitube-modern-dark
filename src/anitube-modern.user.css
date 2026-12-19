@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AniTube Modern Dark
 @namespace      anitube.in.ua
-@version        4.14.1
+@version        4.14.2
 @description    Сучасний темний редизайн для anitube.in.ua — ширший макет, картки, скляна шапка, шрифт Manrope
 @license        MIT
 @preprocessor   default
@@ -2105,8 +2105,6 @@ ul.portfolio_items > li .sl_bg {
   text-transform: none !important;
   cursor: pointer;
 }
-.ratebox2 span:hover { background: var(--red) !important; color: #1a0c10 !important; }
-.ratebox2 span img { width: 15px !important; height: 15px !important; }
 .mwrating { display: inline-flex !important; gap: 4px; align-items: center; }
 .mwrating > div {
   float: none !important;
@@ -2616,13 +2614,6 @@ ul.portfolio_items > li .sl_bg {
   font-weight: 800 !important;
   letter-spacing: .03em;
   white-space: nowrap;
-}
-.n_comment .lcols .ratebox2 li a:hover span { background: var(--red) !important; color: #1a0c10 !important; }
-.n_comment .lcols .ratebox2 li a span img {
-  width: 14px !important;
-  height: 14px !important;
-  margin: 0 !important;
-  transform: none !important;
 }
 .n_comment .lcols .mwrat_gr { background: none !important; padding: 0 !important; min-width: 0; }
 .n_comment .lcols .mwrat_gr span {
@@ -8928,5 +8919,66 @@ body > .container > .title ~ * { color: var(--tx-lo) !important; }
   .left_torrent_info_block :is(.procent_download_block, .procent_distribution_block) { width: 44px !important; height: 44px !important; }
   .left_torrent_info_block :is(.col_download, .col_distribution) { margin-right: 0 !important; }
   .left_torrent_info_block .info_file_torrent { grid-column: 1 / -1; white-space: normal; }
+}
+
+/* ---- Плашка «Додано…» під постером: завжди розкрита (сайт обрізає її до 75px і розкриває при наведенні) ---- */
+.news_2_c_l span.news_link:not(#_) { max-height: none !important; overflow: visible !important; transition: none !important; }
+/* ---- «Вподобати» в коментарях: власне сердечко без кола замість like.svg, при наведенні заповнюється й збільшується ---- */
+.ratebox2 li a span:not(#_) {
+  position: relative;
+  display: inline-block !important;
+  height: 30px !important;
+  padding: 0 12px 0 33px !important;
+  box-sizing: border-box;
+  background: color-mix(in srgb, var(--red) 14%, transparent) !important;
+  border: 1px solid color-mix(in srgb, var(--red) 35%, transparent) !important;
+  border-radius: 8px !important;
+  color: var(--red) !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  line-height: 28px !important;
+  white-space: nowrap;
+  text-transform: lowercase !important;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+.ratebox2 li a span:not(#_)::first-letter { text-transform: uppercase; }
+.ratebox2 li a span:not(#_) img { display: none !important; }
+.ratebox2 li a span:not(#_)::before {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin-top: -8px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpath d='M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpath d='M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform .25s cubic-bezier(.34, 1.56, .64, 1);
+}
+.ratebox2 li a:is(:hover, :focus-visible) span:not(#_) {
+  background: color-mix(in srgb, var(--red) 26%, transparent) !important;
+  border-color: color-mix(in srgb, var(--red) 65%, transparent) !important;
+  color: color-mix(in srgb, var(--red), #fff 30%) !important;
+}
+.ratebox2 li a:is(:hover, :focus-visible) span:not(#_)::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23000' stroke='%23000' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpath d='M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23000' stroke='%23000' stroke-width='2.2' stroke-linejoin='round'%3E%3Cpath d='M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z'/%3E%3C/svg%3E");
+  transform: scale(1.35);
+}
+/* ---- Коментарі на телефоні: автор зверху, текст під ним на всю ширину ---- */
+@media (max-width: 640px) {
+  .n_comment:not(#_) { grid-template-columns: minmax(0, 1fr) !important; }
+  .n_comment:not(#_) > * { grid-column: 1 !important; grid-row: auto !important; }
+  .n_comment:not(#_) > .lcols { width: auto !important; max-width: none !important; }
+  .n_comment:not(#_) > .rcols {
+    min-width: 0;
+    min-height: 0 !important;
+    margin-top: 12px !important;
+    padding: 12px 0 0 !important;
+    border-left: 0 !important;
+    border-top: 1px solid var(--line) !important;
+    overflow-wrap: anywhere;
+  }
 }
 }
