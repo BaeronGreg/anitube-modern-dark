@@ -137,7 +137,7 @@
 
 1. `@version` +1 (патч — дрібниці, мінор — новий блок / сторінка).
 2. JSON: `python -I E:\Claude\_tools\stylus-test\release.py "<ця папка>"`. Скрипт бере з JSON усе до маркера `/* =====…\n   0.` (шрифти й `:root`-блок налаштувань) і дописує стиль від маркера; перевіряє дужки й повідомляє, якщо нового `@var` немає в `:root`-блоці JSON (тоді додай рядок `--ім'я: значення;` туди вручну).
-3. Опубліковано: https://userstyles.world/style/31542/anitube-modern-dark (автор BaeronGreg, MIT, категорія `anitube.in.ua`). Користувач оновлює вручну: Edit → вставити код → зберегти.
+3. Опубліковано: https://userstyles.world/style/31542/anitube-modern-dark (автор BaeronGreg, MIT, категорія `anitube.in.ua`). Увімкнено дзеркало (Mirror source code updates) з raw-файлу GitHub `main`: кожні 4 години (00:04, 04:04 … UTC) USw забирає код, якщо змінився `@version`. Вручну через Edit не викладай — досить `git push` (п. 4). Отже, пуш у `main` з новою версією = публікація для всіх користувачів.
 4. GitHub: https://github.com/BaeronGreg/anitube-modern-dark (публічний, гілка `main`). Ця папка — сам репозиторій: `git add -A`, `git commit -m "Version X.Y.Z: …"`, `git push`. Пуш — лише зі згоди користувача. Автор комітів — noreply-адреса GitHub (задана в локальному `git config`), особисту пошту не вписуй.
 
 ## Відомі обмеження (не баги)
