@@ -3,7 +3,7 @@
 Сучасна темна тема для сайту [anitube.in.ua](https://anitube.in.ua) у форматі UserCSS для розширення **Stylus**.
 Ширший макет, картки із заокругленням, скляна шапка, шрифт Manrope, векторні іконки замість старих картинок.
 
-- **Версія:** 4.14.3
+- **Версія:** 4.15.0
 - **Ліцензія:** MIT
 - **Сторінка стилю:** https://userstyles.world/style/31542/anitube-modern-dark
 - **Код на GitHub:** https://github.com/BaeronGreg/anitube-modern-dark
