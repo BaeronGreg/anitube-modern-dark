@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AniTube Modern Dark
 @namespace      anitube.in.ua
-@version        4.14.2
+@version        4.14.3
 @description    Сучасний темний редизайн для anitube.in.ua — ширший макет, картки, скляна шапка, шрифт Manrope
 @license        MIT
 @preprocessor   default
@@ -45,7 +45,7 @@ a:hover{color:var(--accent2)!important;text-decoration:none!important}
 ::-webkit-scrollbar-thumb:hover{background:var(--accent)}
 #busy_layer{background:rgba(0,0,0,.55)!important}
 #header,.header_img,.header_menu,.content,#footer{width:var(--wrap)!important;max-width:none!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important}
-header{position:var(--stickyHeader,sticky)!important;top:0;height:auto!important;background:color-mix(in srgb,var(--bg) 72%,transparent)!important;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)!important;box-shadow:0 8px 30px -20px #000}
+header:not([class]){position:var(--stickyHeader,sticky)!important;top:0;height:auto!important;background:color-mix(in srgb,var(--bg) 72%,transparent)!important;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)!important;box-shadow:0 8px 30px -20px #000}
 #header{display:flex!important;align-items:center;gap:14px;height:64px!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
 #header>*{float:none!important}
 .header_logo{order:-1;margin:0!important;height:50px!important;background-size:contain!important;background-position:left center!important;flex:none}
@@ -423,7 +423,7 @@ body{padding-bottom:72px!important}
 .story_screens{grid-template-columns:1fr 1fr}
 .content .box.rcol:has(>.topnews){width:100%!important;float:none!important}
 }
-header{z-index:99999!important}
+header:not([class]){z-index:99999!important}
 .main-navigation a,.header_menu *{font-style:normal!important}
 .inc_tab>ul.controls{box-shadow:none!important}
 .inc_tab>ul.controls li a,.inc_tab>ul.controls li a *{border:0!important;box-shadow:none!important;font-style:normal!important;text-shadow:none!important}
@@ -780,7 +780,7 @@ a.op-teaser:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))!
 .playlists-player:not(.fs-active):not(.wr-active) .playlists-videos li:hover{background:var(--s3)!important;border-color:var(--line-2)!important}
 .playlists-player:not(.fs-active):not(.wr-active) .playlists-videos li.active{background:var(--accent)!important;border-color:var(--accent)!important;color:var(--on-accent)!important}
 .playlists-player:not(.fs-active):not(.wr-active) .playlists-videos li svg,.playlists-player:not(.fs-active):not(.wr-active) .playlists-videos li i{opacity:.55}
-html:has(.playlists-player.fs-active) header,html:has(.playlists-player.wr-active) header{z-index:1!important}
+html:has(.playlists-player.fs-active) header:not([class]),html:has(.playlists-player.wr-active) header:not([class]){z-index:1!important}
 .playlists-player.fs-active li.active:not(#_),.playlists-player.wr-active li.active:not(#_){color:var(--tx-hi)!important}
 .playlists-player.fs-active .playlists-lists:not(#_),.playlists-player.wr-active .playlists-lists:not(#_){padding-left:8px!important;padding-right:8px!important;box-sizing:border-box}
 .playlists-player.fs-active .playlists-lists .playlists-items:not(#_),.playlists-player.wr-active .playlists-lists .playlists-items:not(#_){width:100%!important}
@@ -2183,5 +2183,8 @@ form .box>table.tableform input[type="text"]{width:100%!important;box-sizing:bor
 .n_comment:not(#_)>*{grid-column:1!important;grid-row:auto!important}
 .n_comment:not(#_)>.lcols{width:auto!important;max-width:none!important}
 .n_comment:not(#_)>.rcols{min-width:0;min-height:0!important;margin-top:12px!important;padding:12px 0 0!important;border-left:0!important;border-top:1px solid var(--line)!important;overflow-wrap:anywhere}
+}
+@media (min-width: 761px){
+.apm.is-collapsed .apm-list-empty{display:none!important}
 }
 }

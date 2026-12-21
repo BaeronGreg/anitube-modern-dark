@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AniTube Modern Dark
 @namespace      anitube.in.ua
-@version        4.14.2
+@version        4.14.3
 @description    Сучасний темний редизайн для anitube.in.ua — ширший макет, картки, скляна шапка, шрифт Manrope
 @license        MIT
 @preprocessor   default
@@ -113,7 +113,7 @@ a:hover { color: var(--accent2) !important; text-decoration: none !important; }
 /* =========================================================
    2. ШАПКА
    ========================================================= */
-header {
+header:not([class]) {
   position: var(--stickyHeader, sticky) !important;
   top: 0;
   height: auto !important;
@@ -1850,7 +1850,8 @@ footer {
 /* =========================================================
    15. ДРІБНІ ДЕТАЛІ (крихти, рамки, колекції)
    ========================================================= */
-header { z-index: 99999 !important; }
+/* Лише шапка сайту (без класу): <header class="apm-chat-head"> у повідомленнях — не вона */
+header:not([class]) { z-index: 99999 !important; }
 .main-navigation a, .header_menu * { font-style: normal !important; }
 .inc_tab > ul.controls { box-shadow: none !important; }
 .inc_tab > ul.controls li a,
@@ -3498,8 +3499,8 @@ a.op-teaser:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--li
 .playlists-player:not(.fs-active):not(.wr-active) .playlists-videos li svg, .playlists-player:not(.fs-active):not(.wr-active) .playlists-videos li i { opacity: .55; }
 /* Повноекранний режим плеєра (кнопка ⤧) і кімната спільного перегляду: розкладку веде сайт,
    тема лише прибирає шапку з-над плеєра й робить активні пункти читабельними */
-html:has(.playlists-player.fs-active) header,
-html:has(.playlists-player.wr-active) header { z-index: 1 !important; }
+html:has(.playlists-player.fs-active) header:not([class]),
+html:has(.playlists-player.wr-active) header:not([class]) { z-index: 1 !important; }
 .playlists-player.fs-active li.active:not(#_),
 .playlists-player.wr-active li.active:not(#_) { color: var(--tx-hi) !important; }
 /* Ліва панель у повноекранному режимі: усі групи (озвучення, команди, плеєри, діапазони серій)
@@ -8980,5 +8981,9 @@ body > .container > .title ~ * { color: var(--tx-lo) !important; }
     border-top: 1px solid var(--line) !important;
     overflow-wrap: anywhere;
   }
+}
+/* ---- Повідомлення: у згорнутій бічній панелі (76px) не стискати «Діалогів ще немає…» у стовпчик ---- */
+@media (min-width: 761px) {
+  .apm.is-collapsed .apm-list-empty { display: none !important; }
 }
 }
