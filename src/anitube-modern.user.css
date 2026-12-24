@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           AniTube Modern Dark
 @namespace      anitube.in.ua
-@version        4.15.0
+@version        4.16.0
 @description    Сучасний темний редизайн для anitube.in.ua — ширший макет, картки, скляна шапка, шрифт Manrope
 @license        MIT
 @preprocessor   default
@@ -1325,28 +1325,6 @@ img.lcomm-user-foto {
 .video-duration { border-radius: 6px; }
 .play-icon { background: var(--accent) !important; color: var(--on-accent) !important; border-radius: 50%; }
 /* =========================================================
-   9. ЧАТ
-   ========================================================= */
-.lc_area, .lc_chat_list_area, .lc_chat_list { background: none !important; color: var(--tx) !important; border: 0 !important; }
-li.lc_chat_li,
-li.lc_chat_li_foto {
-  background: none !important;
-  color: var(--tx) !important;
-}
-.lc_chat_li_foto_block img { object-fit: cover; }
-.lc_member {
-  color: var(--accent2) !important;
-  background: color-mix(in srgb, var(--accent2) 14%, transparent);
-}
-[class*="lc_modal"],
-.lc_bb_modal_content {
-  background: var(--s2) !important;
-  color: var(--tx) !important;
-  border: 1px solid var(--line-2) !important;
-  border-radius: 12px;
-}
-#lc_new_msgs_btn { background: var(--accent) !important; color: var(--on-accent) !important; border-radius: 999px; }
-/* =========================================================
    10. СТОРІНКА АНІМЕ
    ========================================================= */
 #votes .dcont { padding: 4px !important; }
@@ -1869,15 +1847,6 @@ button.vresult { padding: 0 !important; background: none !important; }
 .colekcii li, .colekcii .li_text { overflow: visible !important; height: auto !important; max-height: none !important; }
 .colekcii .li_poster img { max-width: none !important; max-height: none !important; }
 #carousel .li_poster { border-radius: 10px; overflow: hidden; }
-/* Чат: плашка для гостей */
-.lc_doregerr {
-  border: 1px solid var(--line) !important;
-  border-radius: 12px !important;
-  background: var(--s2) !important;
-  color: var(--tx) !important;
-  overflow: hidden;
-}
-.lc_doregerr > div { background: color-mix(in srgb, var(--accent2) 12%, transparent) !important; color: var(--tx) !important; }
 /* Підзаголовки на сторінці аніме і блок коментарів */
 .story_c_text > h2,
 #comml > h2 {
@@ -4818,8 +4787,7 @@ form[name="userinfo"] select {
 .lc-filter[open] > summary { color: var(--accent) !important; }
 .lc-count, .lc-empty { color: var(--tx-lo) !important; }
 .lc-form,
-.lc-ac-list,
-.lc_bb_panel {
+.lc-ac-list {
   color: var(--tx) !important;
 }
 .lc-form { box-shadow: none !important; }
@@ -4832,14 +4800,6 @@ form[name="userinfo"] select {
   border: 1px solid var(--line-2) !important;
   border-radius: 99px !important;
 }
-.lc_bb_btn {
-  background: var(--s2) !important;
-  color: var(--tx) !important;
-  border: 1px solid var(--line) !important;
-  border-radius: 7px !important;
-  box-shadow: none !important;
-}
-.lc_bb_btn:hover { color: var(--accent) !important; border-color: var(--accent) !important; }
 /* ---- Сортування швидкого пошуку ---- */
 #sortResults,
 select#sortResults {
@@ -5520,103 +5480,6 @@ article.story > noindex:has(> .box > a > img) { display: var(--showDonate, none)
   .news_post img { width: 110px !important; }
   .news_2_c_l .news_date { top: 113px !important; }
 }
-/* ---- Чат: панель форматування, поле, кнопки ---- */
-.lc_bb_panel {
-  display: flex !important;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 2px !important;
-  height: auto !important;
-  margin: 10px 0 0 !important;
-  padding: 4px !important;
-  background: var(--s2) !important;
-  border: 1px solid var(--line) !important;
-  border-bottom: 0 !important;
-  border-radius: 12px 12px 0 0 !important;
-  box-shadow: none !important;
-}
-.lc_bb_panel > li {
-  float: none !important;
-  display: grid !important;
-  place-items: center;
-  width: 30px !important;
-  height: 28px !important;
-  margin: 0 !important;
-  border-radius: 7px !important;
-  cursor: pointer;
-  opacity: .8;
-  transition: background-color .15s, opacity .15s;
-}
-.lc_bb_panel > li:hover { background-color: var(--s3) !important; opacity: 1; }
-.lc_bb_panel > li.lc_bb_b,
-.lc_bb_panel > li.lc_bb_i,
-.lc_bb_panel > li.lc_bb_u,
-.lc_bb_panel > li.lc_bb_s {
-  filter: invert(1) brightness(.85);
-}
-.lc_bb_panel > li.lc_bb_b:hover,
-.lc_bb_panel > li.lc_bb_i:hover,
-.lc_bb_panel > li.lc_bb_u:hover,
-.lc_bb_panel > li.lc_bb_s:hover {
-  background-color: color-mix(in srgb, var(--s3), #fff 60%) !important;
-  filter: invert(1);
-}
-.lc_bb_panel > li.lc_bb_sep {
-  width: 1px !important;
-  height: 18px !important;
-  margin: 0 4px !important;
-  background: var(--line-2) !important;
-  opacity: 1;
-}
-.lc_textarea { margin: 0 !important; padding: 0 !important; }
-.lc_textarea textarea,
-#lc_text {
-  display: block;
-  width: 100% !important;
-  box-sizing: border-box !important;
-  resize: vertical;
-  margin: 0 !important;
-  padding: 10px 12px !important;
-  border-radius: 0 !important;
-  color: var(--tx-hi) !important;
-  border: 1px solid var(--line) !important;
-  font: 14px/1.5 var(--font) !important;
-  box-shadow: none !important;
-  outline: 0 !important;
-}
-#lc_text:focus { border-color: color-mix(in srgb, var(--accent) 60%, transparent) !important; }
-.lc_progress { height: 2px !important; background: var(--s3) !important; border: 0 !important; }
-.lc_progress_bar { background: linear-gradient(90deg, var(--accent), var(--accent2)) !important; }
-.lc_buttons {
-  display: flex !important;
-  align-items: center;
-  gap: 8px;
-  height: auto !important;
-  margin: 0 !important;
-  padding: 7px 8px 7px 12px !important;
-  background: var(--s2) !important;
-  border: 1px solid var(--line) !important;
-  border-top: 0 !important;
-  border-radius: 0 0 12px 12px !important;
-}
-.lc_buttons > * { float: none !important; margin: 0 !important; }
-.lc_buttons .lc_symb_left {
-  order: -1;
-  margin-right: auto !important;
-  color: var(--tx-lo) !important;
-  font-size: 12px !important;
-  line-height: 1 !important;
-  height: auto !important;
-}
-.lc_buttons a:not(.lc_add) { display: grid !important; place-items: center; width: 30px; height: 30px; border-radius: 8px; opacity: .75; }
-.lc_buttons a:not(.lc_add):hover { background: var(--s3) !important; opacity: 1; }
-.lc_buttons a.lc_add {
-  order: 10;
-  height: 32px !important;
-  padding: 0 16px !important;
-  border-radius: 9px !important;
-  font: 700 13px/32px var(--font) !important;
-}
 /* ---- Календар: рівна сітка «рік + 4 сезони» ---- */
 .box.rcol > .news_2:has(> a > .calend) {
   display: grid !important;
@@ -6081,15 +5944,6 @@ select option:disabled { color: var(--tx-lo); }
   }
   ol.sidebox-c.tops > li { grid-column: 2; }
 }
-/* Картинки й стікери в чаті — не ширші за повідомлення */
-.lc_chat_li_text img {
-  max-width: min(240px, 100%) !important;
-  max-height: 220px !important;
-  width: auto !important;
-  height: auto !important;
-  object-fit: contain;
-  border-radius: 8px;
-}
 
 /* Фільтр каталогу на вузьких екранах: кнопки-мітки можуть стискатися й переносити текст — блок не вилазить за край */
 .lcol > form:has(.filter-box), .filter-wrap, .filter-box { max-width: 100% !important; min-width: 0 !important; box-sizing: border-box; }
@@ -6334,44 +6188,6 @@ img[src*="dleimages/delete.png"] { content: url("data:image/svg+xml,%3Csvg xmlns
 img[src*="dleimages/delete.png"]:hover { content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237aa2f7' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E"); }
 h1 > a > img[src*="images/resize.png"] { width: 18px !important; height: 18px !important; margin-top: 4px; opacity: .85; }
 .content .box > h4 img.roll { width: 18px !important; height: 18px !important; opacity: .85; cursor: pointer; }
-/* Панель форматування чату */
-.lc_bb_panel > li:not(.lc_bb_sep) {
-  position: relative;
-  background-image: none !important;
-  filter: none !important;
-  font-size: 0 !important;
-  text-indent: 0 !important;
-  color: var(--tx-lo) !important;
-  opacity: 1 !important;
-}
-.lc_bb_panel > li:not(.lc_bb_sep)::before { content: ""; position: absolute; inset: 0; background: currentColor; }
-.lc_bb_panel > li:not(.lc_bb_sep):hover { color: var(--accent) !important; }
-.lc_bb_panel > li.lc_bb_b::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 4h8a4 4 0 0 1 0 8H6zM6 12h9a4 4 0 0 1 0 8H6z'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 4h8a4 4 0 0 1 0 8H6zM6 12h9a4 4 0 0 1 0 8H6z'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_i::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 4h-9M14 20H5M15 4 9 20'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 4h-9M14 20H5M15 4 9 20'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_u::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 4v6a6 6 0 0 0 12 0V4M4 20h16'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 4v6a6 6 0 0 0 12 0V4M4 20h16'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_s::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 4H9a3 3 0 0 0-2.8 4M14 12a4 4 0 0 1 0 8H6M4 12h16'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 4H9a3 3 0 0 0-2.8 4M14 12a4 4 0 0 1 0 8H6M4 12h16'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_leech::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_link::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_image::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4M21 15l-5-5L5 21'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4M21 15l-5-5L5 21'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_img::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4M21 15l-5-5L5 21'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4M21 15l-5-5L5 21'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_video::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4zM10 9l5 3-5 3z'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4zM10 9l5 3-5 3z'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_youtube::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4zM10 9l5 3-5 3z'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4zM10 9l5 3-5 3z'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_quote::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21c3 0 7-1 7-8V5H3v7h4c0 3-1 5-4 5zM14 21c3 0 7-1 7-8V5h-7v7h4c0 3-1 5-4 5z'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21c3 0 7-1 7-8V5H3v7h4c0 3-1 5-4 5zM14 21c3 0 7-1 7-8V5h-7v7h4c0 3-1 5-4 5z'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_bb_panel > li.lc_bb_emo::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-/* Значки «Архів» і «Правила» в чаті */
-.lc_buttons i.lc_icon_archive,
-.lc_buttons i.lc_icon_rules {
-  display: inline-block !important;
-  width: 16px !important;
-  height: 16px !important;
-  background: currentColor !important;
-  color: var(--tx-lo) !important;
-  vertical-align: middle;
-}
-.lc_buttons a:hover i.lc_icon_archive,
-.lc_buttons a:hover i.lc_icon_rules { color: var(--accent) !important; }
-.lc_buttons i.lc_icon_archive { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4h18v4H3zM5 8v11a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8M10 12h4'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4h18v4H3zM5 8v11a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8M10 12h4'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
-.lc_buttons i.lc_icon_rules { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01'/%3E%3C/svg%3E"); -webkit-mask-position: center; -webkit-mask-size: 16px; -webkit-mask-repeat: no-repeat; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01'/%3E%3C/svg%3E"); mask-position: center; mask-size: 16px; mask-repeat: no-repeat; }
 /* ---- «Спільний перегляд» — компактний рядок: заголовок, опис і кнопки поруч ---- */
 .box:has(> .wr-widget-outer) {
   display: flex !important;
@@ -6452,7 +6268,6 @@ h1 > a > img[src*="images/resize.png"] { width: 18px !important; height: 18px !i
 .header_search .search_btn_on:not(#_),
 .watchroom-create-btn:not(#_),
 #watchroom-do-join:not(#_),
-.lc_buttons a.lc_add:not(#_),
 .fbutton:not(#_),
 input[type="submit"]:not(#_),
 #logform button:not(#_),
@@ -6470,7 +6285,6 @@ input[type="submit"]:not(#_),
 .header_search .search_btn_on:not(#_):hover,
 .watchroom-create-btn:not(#_):hover,
 #watchroom-do-join:not(#_):hover,
-.lc_buttons a.lc_add:not(#_):hover,
 .fbutton:not(#_):hover,
 input[type="submit"]:not(#_):hover,
 #logform button:not(#_):hover,
@@ -6481,8 +6295,7 @@ input[type="submit"]:not(#_):hover,
   color: var(--tx-hi) !important;
   filter: none !important;
 }
-.watchroom-create-btn i,
-.lc_buttons a.lc_add i { color: inherit !important; }
+.watchroom-create-btn i { color: inherit !important; }
 
 /* ---- Рядок «Код кімнати»: поле й «Увійти» тієї ж висоти, що й кнопки поруч ---- */
 .box > .wr-widget-outer #watchroom-join-panel { margin: 0 !important; }
@@ -6673,168 +6486,87 @@ input[type="submit"]:not(#_):hover,
 }
 
 /* =========================================================
-   ЧАТ — сучасний вигляд: аватар | ім'я + час | текст; без ліній між повідомленнями,
-   дії «від.» / «цит.» з'являються при наведенні на місці часу
+   ЧАТ (.achat, модуль anichat, з грудня 2026): сайт малює його на власних змінних --ac-*.
+   Тут вони лише прив'язані до токенів теми; вікна чату (.ac-dialog, .ac-picker) лежать просто в body,
+   тому змінні задано на body. :not(#_) — бо CSS чату підключається пізніше й має body.dark
    ========================================================= */
-.lc_chat_list_area,
-.lc_chat_list { scrollbar-width: thin; scrollbar-color: var(--s3) transparent; }
-.lc_chat_list { padding: 2px 0 !important; }
-li.lc_chat_li,
-li.lc_chat_li_foto {
-  position: relative;
-  display: grid !important;
-  grid-template-columns: 34px minmax(0, 1fr) auto;
-  grid-template-areas: "ava name date" "ava text text";
-  column-gap: 10px;
-  row-gap: 1px;
-  margin: 0 0 2px !important;
-  padding: 8px 8px 9px !important;
-  border: 0 !important;
-  border-radius: 12px !important;
-  list-style: none !important;
-  font-family: var(--font) !important;
-  transition: background-color .15s;
+body:not(#_) {
+  --ac-a: var(--accent);
+  --ac-a-on: var(--on-accent);
+  --ac-link: var(--accent);
+  --ac-bg: var(--bg);
+  --ac-s1: var(--s1);
+  --ac-s2: var(--s1);
+  --ac-s3: var(--s2);
+  --ac-s4: var(--s3);
+  --ac-b1: var(--line);
+  --ac-b2: var(--line-2);
+  --ac-t1: var(--tx-hi);
+  --ac-t2: var(--tx);
+  --ac-t3: var(--tx-lo);
+  --ac-c-green: var(--green);
+  --ac-c-cyan: #7fdbe6;
+  --ac-c-rose: var(--red);
+  --ac-font-body: var(--font);
+  --ac-font-head: var(--font);
+  --ac-shadow-pop: 0 24px 60px -16px #000;
 }
-li.lc_chat_li:not(:has(> .lc_chat_li_foto_block)) { grid-template-columns: 0 minmax(0, 1fr) auto; column-gap: 0; }
-li.lc_chat_li:hover { background: var(--s2) !important; }
-li.lc_chat_li > .lc_chat_li_foto_block {
-  grid-area: ava;
-  align-self: start;
-  position: static !important;
-  float: none !important;
-  display: block !important;
-  width: 34px !important;
-  height: 34px !important;
-  margin: 1px 0 0 !important;
-  padding: 0 !important;
+:is(.achat, .ac-dialog, .ac-picker, .ac-selquote, .ac-field):not(#_) { color-scheme: dark; }
+/* Далі — проти правил сайту body:not(.dark) …, які фарбують чат у білий, якщо на body немає класу dark */
+.achat-list > .ac-msg:not(#_) { background: none; border: 0; border-radius: 12px; }
+.achat-list > .ac-msg:not(#_):hover { background: var(--s2); }
+.achat-list > .ac-msg.is-mention:not(#_) { background: color-mix(in srgb, var(--accent) 14%, transparent); box-shadow: inset 3px 0 0 var(--accent); }
+.achat-list > .ac-msg.is-fresh:not(#_) { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.ac-ava:not(#_) { border-radius: 50%; }
+.ac-text:not(#_) { color: var(--tx); font-size: 14px; }
+.ac-text:not(#_) a:not(.ac-img) { color: var(--accent); }
+:is(.ac-time, .ac-edited):not(#_) { color: var(--tx-lo); }
+/* Кольори імен за групами — яскраві, читаються на темному */
+.ac-name:not(#_) { color: var(--tx-hi) !important; }
+.ac-g1:not(#_) { color: var(--red) !important; }
+.ac-g2:not(#_) { color: #7fdbe6 !important; }
+.ac-g3:not(#_) { color: var(--green) !important; }
+.ac-g4:not(#_) { color: var(--accent) !important; }
+.ac-g5:not(#_) { color: var(--tx-lo) !important; }
+.ac-g8:not(#_) { color: #a9b3f7 !important; }
+.ac-g13:not(#_) { color: #e7a8ee !important; }
+.ac-g15:not(#_) { color: #6fd6a4 !important; }
+.ac-g21:not(#_) { color: #ff8a89 !important; }
+.ac-text .ac-mention:not(#_) { padding: 1px 6px; border-radius: 6px; color: var(--accent2); font-weight: 700; background: color-mix(in srgb, var(--accent2) 14%, transparent); }
+.ac-quote:not(#_) { background: color-mix(in srgb, var(--accent) 8%, var(--s1)); border: 0; box-shadow: inset 3px 0 0 var(--accent); color: var(--tx); }
+.ac-quote cite:not(#_) { color: var(--accent); font-weight: 700; }
+.ac-quote cite:not(#_)::before { color: var(--tx-lo); }
+.ac-ref:not(#_) { background: color-mix(in srgb, var(--accent) 8%, var(--s1)); }
+.ac-ref :is(i, b):not(#_) { color: var(--accent); }
+.achat-older:not(#_) { background: var(--s2); border-color: var(--line-2); color: var(--tx); }
+.achat-older:not(#_):hover { border-color: var(--accent); color: var(--accent); }
+/* Поле вводу — одна картка з панеллю кнопок, без рамки в рамці */
+.achat-input textarea:not(#_) { background: none !important; border: 0 !important; box-shadow: none !important; }
+/* Вікна чату: архів, правила, вставка посилання */
+.ac-dialog:not(#_) { background: var(--s1); border-color: var(--line-2); border-radius: var(--r); color: var(--tx); }
+.ac-dialog.ac-media:not(#_) { background: none; border: 0; }
+:is(.ac-dialog-head, .ac-archive-form, .ac-dialog-foot):not(#_) { background: var(--s1); border-color: var(--line); }
+.ac-media :is(.ac-dialog-head, .ac-dialog-foot):not(#_) { background: none; }
+.ac-dialog-foot:not(#_) { border-radius: 0 0 var(--r) var(--r); }
+.ac-dialog-head h3:not(#_) { color: var(--tx-hi); }
+.ac-dialog-x:not(#_) { color: var(--tx-lo); }
+.ac-dialog-x:not(#_):hover { background: var(--s3); color: var(--tx-hi); }
+.ac-field:not(#_) { background: var(--bg) !important; border: 1px solid var(--line-2) !important; border-radius: 9px !important; color: var(--tx-hi) !important; }
+.ac-field:not(#_):focus { border-color: var(--accent) !important; }
+.ac-field:not(#_)::placeholder { color: var(--tx-lo); }
+:is(.ac-dbtn, .ac-page):not(#_) { background: var(--s2); border-color: var(--line-2); border-radius: 9px; color: var(--tx); }
+:is(.ac-dbtn, .ac-page):not(#_):hover { background: var(--s3); border-color: var(--accent); color: var(--tx-hi); filter: none; }
+:is(.achat-pop, .achat-suggest):not(#_) { background: var(--s2); border-color: var(--line-2); border-radius: 12px; color: var(--tx); }
+/* Стікери: частина прозора з білою бахромою, частина з білим тлом — однакова світла картка для всіх */
+:is(.ac-smile, .achat-smile-grid img):not(#_) { background: #fff; border-radius: 8px; }
+/* «Надіслати» — тональна, як інші головні кнопки теми */
+:is(.achat-send, .ac-dbtn.is-primary, .ac-page.is-on):not(#_) {
+  background: color-mix(in srgb, var(--accent) 20%, var(--s2));
+  color: color-mix(in srgb, var(--accent), #fff 30%);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  box-shadow: none;
 }
-li.lc_chat_li > .lc_chat_li_foto_block img {
-  display: block;
-  width: 34px !important;
-  height: 34px !important;
-  margin: 0 !important;
-  border-radius: 50% !important;
-  box-shadow: 0 0 0 1px var(--line) !important;
-}
-li.lc_chat_li > a.lc_chat_li_autor {
-  grid-area: name;
-  align-self: baseline;
-  min-width: 0;
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  position: static !important;
-  float: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  font: 800 13.5px/1.35 var(--font) !important;
-  text-decoration: none !important;
-}
-li.lc_chat_li > .lc_chat_li_date {
-  grid-area: date;
-  align-self: baseline;
-  position: static !important;
-  float: none !important;
-  margin: 0 0 0 8px !important;
-  padding: 0 !important;
-  white-space: nowrap;
-  color: var(--tx-lo) !important;
-  font: 600 11px/1.35 var(--font) !important;
-  font-variant-numeric: tabular-nums;
-}
-li.lc_chat_li > .lc_chat_li_text {
-  grid-area: text;
-  min-width: 0;
-  margin: 2px 0 0 !important;
-  padding: 0 !important;
-  color: var(--tx) !important;
-  font: 14px/1.55 var(--font) !important;
-  overflow-wrap: anywhere;
-}
-.lc_chat_li_text * { font-family: inherit !important; }
-.lc_chat_li_text .lc_member { padding: 1px 6px !important; border-radius: 6px !important; font-weight: 700 !important; }
-.lc_chat_li_text .title_quote { margin: 4px 0 0 !important; font-size: 12px !important; }
-.lc_chat_li_text .quote { margin: 2px 0 6px !important; padding: 6px 10px !important; font-size: 13px !important; }
-/* Дії над повідомленням — маленькі кнопки на місці часу при наведенні */
-li.lc_chat_li > .lc_chat_li_act {
-  position: absolute !important;
-  top: 6px;
-  right: 6px;
-  z-index: 2;
-  display: flex !important;
-  gap: 4px;
-  margin: 0 !important;
-  padding: 2px !important;
-  background: var(--s2) !important;
-  border-radius: 8px;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity .15s;
-}
-li.lc_chat_li:hover > .lc_chat_li_act,
-li.lc_chat_li:focus-within > .lc_chat_li_act { opacity: 1; pointer-events: auto; }
-/* Під час наведення час ховається повністю — кнопки не накладаються на довгу дату */
-li.lc_chat_li:hover > .lc_chat_li_date,
-li.lc_chat_li:focus-within > .lc_chat_li_date { visibility: hidden; }
-
-/* Гіфки й картинки — окремим блоком під текстом (а не в рядку, де текст «прилипав» до їхнього низу) */
-.lc_chat_li_text img:not([src*="/smilies/"]) {
-  display: block !important;
-  width: auto !important;
-  height: auto !important;
-  max-width: min(280px, 100%) !important;
-  max-height: 220px !important;
-  margin: 6px 0 !important;
-  border-radius: 10px !important;
-  object-fit: contain;
-}
-.lc_chat_li_text a:has(> img:not([src*="/smilies/"])) { display: block; width: fit-content; max-width: 100%; }
-/* Стікери сайту — однакові картки 52×52 по центру рядка, із заокругленням (у GIF уже є власне світле тло) */
-.lc_chat_li_text img[src*="/smilies/"] {
-  display: inline-block !important;
-  width: 52px !important;
-  height: 52px !important;
-  max-width: none !important;
-  margin: 2px 2px !important;
-  vertical-align: middle !important;
-  object-fit: contain;
-  border-radius: 10px !important;
-}
-/* Перенос рядка відразу після стікера/гіфки не додає порожнього місця */
-.lc_chat_li_text img:not([src*="/smilies/"]) + br,
-.lc_chat_li_text a:has(> img) + br { display: none; }
-.lc_chat_li_act > li {
-  float: none !important;
-  margin: 0 !important;
-  padding: 3px 8px !important;
-  list-style: none !important;
-  border-radius: 6px;
-  background: var(--s3) !important;
-  color: var(--tx) !important;
-  font: 700 11px/1.3 var(--font) !important;
-  cursor: pointer;
-}
-.lc_chat_li_act > li:hover { background: color-mix(in srgb, var(--accent) 22%, var(--s3)) !important; color: var(--tx-hi) !important; }
-/* Сенсорні екрани (без наведення): дії завжди видно під текстом */
-@media (hover: none) {
-  li.lc_chat_li,
-  li.lc_chat_li_foto { grid-template-areas: "ava name date" "ava text text" "ava act act"; }
-  li.lc_chat_li > .lc_chat_li_act { position: static !important; grid-area: act; justify-self: end; margin-top: 4px !important; padding: 0 !important; background: none !important; opacity: 1; pointer-events: auto; }
-}
-
-/* Поле вводу — одна картка: панель, текст, лічильник і кнопки разом; при фокусі вся картка підсвічується */
-#lc_text {
-  background: var(--s1) !important;
-  border-color: var(--line) !important;
-  border-left: 1px solid var(--line) !important;
-  border-right: 1px solid var(--line) !important;
-  min-height: 72px;
-}
-.lc_area:has(#lc_text:focus) .lc_bb_panel,
-.lc_area:has(#lc_text:focus) .lc_buttons,
-.lc_area:has(#lc_text:focus) #lc_text { border-color: color-mix(in srgb, var(--accent) 55%, transparent) !important; }
-.lc_progress { margin: 0 1px !important; }
-
+:is(.achat-send, .ac-dbtn.is-primary):not(#_):hover { background: color-mix(in srgb, var(--accent) 32%, var(--s2)); border-color: var(--accent); color: var(--tx-hi); filter: none; }
 /* =========================================================
    СТАТТІ: обкладинка праворуч з датою на ній, читабельний текст,
    відео й картинки на всю ширину колонки з заокругленням
@@ -6955,97 +6687,6 @@ li.lc_chat_li:focus-within > .lc_chat_li_date { visibility: hidden; }
 
 /* ---- Кольори тексту, які автори ставлять у редакторі (палітра редактора сайту):
    чорний і темно-сірі — звичайний колір тексту теми, темні відтінки — світлі того ж кольору ---- */
-:is(.story_c, .lc_chat_li_text) [style*="#000000" i],
-:is(.story_c, .lc_chat_li_text) [style*="#000;" i],
-:is(.story_c, .lc_chat_li_text) [style*="#424242" i],
-:is(.story_c, .lc_chat_li_text) [style*="#636363" i],
-:is(.story_c, .lc_chat_li_text) [style*="#333333" i],
-:is(.story_c, .lc_chat_li_text) [style*="#222222" i],
-:is(.story_c, .lc_chat_li_text) [style*="#111111" i],
-:is(.story_c, .lc_chat_li_text) [style*="color: black" i],
-:is(.story_c, .lc_chat_li_text) [style*="color:black" i] { color: inherit !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#9C0000" i],
-:is(.story_c, .lc_chat_li_text) [style*="#630000" i],
-:is(.story_c, .lc_chat_li_text) [style*="#731842" i],
-:is(.story_c, .lc_chat_li_text) [style*="#4A1031" i] { color: #f7768e !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#B56308" i],
-:is(.story_c, .lc_chat_li_text) [style*="#7B3900" i] { color: #ff9e64 !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#BD9400" i],
-:is(.story_c, .lc_chat_li_text) [style*="#846300" i] { color: #e0af68 !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#397B21" i],
-:is(.story_c, .lc_chat_li_text) [style*="#295218" i] { color: #9ece6a !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#104A5A" i],
-:is(.story_c, .lc_chat_li_text) [style*="#083139" i] { color: #73daca !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#085294" i],
-:is(.story_c, .lc_chat_li_text) [style*="#003163" i],
-:is(.story_c, .lc_chat_li_text) [style*="#0000FF" i] { color: #7aa2f7 !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#311873" i],
-:is(.story_c, .lc_chat_li_text) [style*="#21104A" i],
-:is(.story_c, .lc_chat_li_text) [style*="#9C00FF" i] { color: #bb9af7 !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#FF00FF" i] { color: #ff7ad9 !important; }
-
-/* ---- Чат: вікно «Ви були офлайн… / Я повернувся» — картка теми поверх розмитого чату ---- */
-.lc_chat_list_area { position: relative; }
-.lc_chat_timeout {
-  position: absolute !important;
-  inset: 0 !important;
-  z-index: 5;
-  display: grid !important;
-  place-items: center;
-  width: auto !important;
-  height: auto !important;
-  margin: 0 !important;
-  padding: 12px !important;
-  background: color-mix(in srgb, var(--bg) 62%, transparent) !important;
-  backdrop-filter: blur(6px);
-  border-radius: 12px;
-}
-.lc_chat_timeout_descr {
-  position: static !important;
-  top: auto !important;
-  display: flex !important;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  width: min(100%, 280px) !important;
-  margin: 0 !important;
-  padding: 20px 18px 18px !important;
-  background: var(--s1) !important;
-  border: 1px solid var(--line-2) !important;
-  border-radius: 14px !important;
-  box-shadow: 0 18px 40px -18px #000 !important;
-  color: var(--tx-hi) !important;
-  font: 700 14px/1.45 var(--font) !important;
-  text-align: center;
-  text-shadow: none !important;
-}
-.lc_chat_timeout_descr > img {
-  display: block !important;
-  width: 96px !important;
-  height: auto !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  opacity: .9;
-}
-a.lc_chat_timeout_imback {
-  display: inline-flex !important;
-  align-items: center;
-  justify-content: center;
-  width: auto !important;
-  height: 38px !important;
-  margin: 2px 0 0 !important;
-  padding: 0 20px !important;
-  background: color-mix(in srgb, var(--accent) 20%, var(--s2)) !important;
-  background-image: none !important;
-  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent) !important;
-  border-radius: 10px !important;
-  color: color-mix(in srgb, var(--accent), #fff 30%) !important;
-  font: 700 13.5px/1 var(--font) !important;
-  text-decoration: none !important;
-  text-shadow: none !important;
-  box-shadow: none !important;
-}
-a.lc_chat_timeout_imback:hover { background: color-mix(in srgb, var(--accent) 32%, var(--s2)) !important; border-color: var(--accent) !important; color: var(--tx-hi) !important; }
 
 /* ---- Трейлер: мініатюра заповнює рамку (без чорних смуг по боках, що є в самих кадрах YouTube) ---- */
 .trailer_preview { overflow: hidden !important; border-radius: 12px !important; }
@@ -7330,10 +6971,6 @@ ol.sidebox-c.tops > .top-img img {
 .story_c_text [style*="font-size:24pt" i], .story_c_text [style*="font-size: 24pt" i],
 .story_c_text [style*="font-size:36pt" i], .story_c_text [style*="font-size: 36pt" i] { font-size: 1.38em !important; font-weight: 700; }
 /* Неонові кольори з палітри редактора — м'якші відтінки того ж кольору */
-:is(.story_c, .lc_chat_li_text) [style*="#FF0000" i] { color: #f7768e !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#00FF00" i] { color: #9ece6a !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#FFFF00" i] { color: #e0af68 !important; }
-:is(.story_c, .lc_chat_li_text) [style*="#00FFFF" i] { color: #7dcfff !important; }
 
 /* Картинки в тексті новин і статей: обрізаємо по 2 px з країв — у багатьох файлах по краю є біла/світла смужка */
 .story_c_text img[style*="max-width" i],
